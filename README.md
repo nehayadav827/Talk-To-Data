@@ -193,7 +193,7 @@ TALKTODATA/
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/aanshik-dev/Insight-Forge_Talk2Data.git
+git clone https://github.com/nehayadav827/Talk-To-Data.git
 cd Insight-Forge_Talk2Data
 ```
 
